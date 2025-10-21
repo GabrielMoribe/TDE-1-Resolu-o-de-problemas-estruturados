@@ -135,9 +135,9 @@ public class Image {
             fila.enqueue(new Pixel(x, y + 1));
             fila.enqueue(new Pixel(x, y - 1));
 
-            if (frameCounter % 10 == 0) {
+            if (frameCounter % 20 == 0) {
                 dispatchUpdate();
-                sleepQuiet(30);
+                sleepQuiet(10);
             }
             frameCounter++;
         }
